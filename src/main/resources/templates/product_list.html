@@ -1,0 +1,7 @@
+<h1>Продукты</h1>
+<ul>
+    <li th:each="product : ${products}">
+        <a th:href="@{/products/{id}(id=${product.id})}"
+           th:text="${product.name}"></a>
+    </li>
+</ul>

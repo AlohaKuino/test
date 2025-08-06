@@ -1,0 +1,10 @@
+<h1>Редактировать хинт</h1>
+<a th:href="@{/products/{id}(id=${hint.build.product.id})}">← Назад к билдам</a>
+<form th:action="@{/hints/edit}" method="post" th:object="${hint}">
+    <input type="hidden" th:field="*{id}" />
+
+    <label>Текст:</label>
+    <input type="text" th:field="*{text}" />
+
+    <button type="submit">Сохранить</button>
+</form>
